@@ -1,0 +1,36 @@
+/* Starfall Survey — page chrome. The game is the canvas; this file only
+   centres it on a dark page and keeps it at its 1280x720 aspect. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #02040a;
+  color: #dbeafe;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  background: #04060f;
+  border: 1px solid rgba(125, 211, 252, 0.25);
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(37, 99, 235, 0.25);
+  cursor: crosshair;
+}
+
+noscript p {
+  max-width: 560px;
+  margin: 24px auto;
+  text-align: center;
+  line-height: 1.5;
+}
